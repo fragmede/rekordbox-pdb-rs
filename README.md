@@ -1,5 +1,9 @@
 # rekordbox-pdb (Rust)
 
+[![Crates.io](https://img.shields.io/crates/v/rekordbox-pdb.svg)](https://crates.io/crates/rekordbox-pdb)
+[![Docs.rs](https://img.shields.io/docsrs/rekordbox-pdb)](https://docs.rs/rekordbox-pdb)
+[![License: MIT](https://img.shields.io/crates/l/rekordbox-pdb.svg)](LICENSE)
+
 A dependency-free Rust crate to **read and write** the databases rekordbox
 writes to USB sticks for CDJ/XDJ players:
 
